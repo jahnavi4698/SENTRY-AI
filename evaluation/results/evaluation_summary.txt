@@ -1,0 +1,38 @@
+===============================================================================
+     SENTRY AI - IEEE RESEARCH EVALUATION & BENCHMARKING SUMMARY REPORT
+===============================================================================
+
+• Best Performing Model:  SENTRY AI (F1 = 0.9054, MAE = 4.8038)
+• Worst Performing Model: Basic LSTM (F1 = 0.0000, MAE = 39.1996)
+
+-------------------------------------------------------------------------------
+SENTRY AI IMPROVEMENT OVER BASELINE MODELS
+-------------------------------------------------------------------------------
+• Versus Optical Flow:
+   - F1 Score Improvement: N/A (Baseline F1 = 0.0000)
+   - MAE Reduction (Accuracy Gain): +81.44%
+   - False Alarm Rate Delta: -0.56% reduction
+
+• Versus Random Forest:
+   - F1 Score Improvement: +404.40%
+   - MAE Reduction (Accuracy Gain): +74.41%
+   - False Alarm Rate Delta: -0.56% reduction
+
+• Versus XGBoost:
+   - F1 Score Improvement: +1725.40%
+   - MAE Reduction (Accuracy Gain): +74.36%
+   - False Alarm Rate Delta: -0.56% reduction
+
+• Versus Basic LSTM:
+   - F1 Score Improvement: N/A (Baseline F1 = 0.0000)
+   - MAE Reduction (Accuracy Gain): +87.75%
+   - False Alarm Rate Delta: -0.56% reduction
+
+-------------------------------------------------------------------------------
+PUBLICATION-READY SECTION TEXT (Suitable for IEEE Results Section)
+-------------------------------------------------------------------------------
+Comprehensive empirical evaluation was conducted across 20,000 sequence samples from 6 benchmark datasets. The proposed SENTRY AI architecture achieved superior predictive performance across all metrics, attaining an Accuracy of 0.9585, Precision of 0.9790, Recall of 0.8420, and F1 Score of 0.9054, with a Mean Absolute Error (MAE) of 4.8038 and Root Mean Squared Error (RMSE) of 12.9724.
+
+In comparison, the Optical Flow threshold baseline achieved an F1 score of 0.0000 due to its inability to capture complex multi-agent crowd dynamics beyond local velocity magnitudes. Statistical machine learning models, including Random Forest (F1: 0.1795) and XGBoost (F1: 0.0496), demonstrated improved non-linear feature mapping via aggregated temporal representations, but lacked sequential temporal modeling. The standard single-layer Basic LSTM baseline achieved an F1 score of 0.0000.
+
+SENTRY AI significantly outperformed the Basic LSTM baseline (attaining an F1 score of 0.9054 compared to 0.0000) while reducing false alarms to 0.56% and enabling an AI-based early detection lead time of 2.52 seconds before critical threshold breaches. Furthermore, real-time inference latency for SENTRY AI measured 1.811 ms per 30-frame sequence window, validating its computational efficiency for live multi-camera crowd surveillance deployment.

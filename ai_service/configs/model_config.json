@@ -1,0 +1,44 @@
+{
+  "system_name": "SENTRY AI Machine Learning System",
+  "dataset_name": "UMN Crowd Benchmark Dataset (University of Minnesota)",
+  "dataset_description": "Benchmark dataset containing 11 video sequences across 3 scenes (Lawn, Plaza, Concourse) documenting normal-to-panic crowd transitions.",
+  "model_architecture": "CrowdPanicLSTM",
+  "model_version": "2.0.0",
+  "seq_len": 30,
+  "input_dim": 10,
+  "hidden_dim": 64,
+  "num_layers": 2,
+  "output_dim": 3,
+  "fps": 30.0,
+  "prediction_horizons": {
+    "step_1": "+1.0s (+30 frames)",
+    "step_2": "+2.0s (+60 frames)",
+    "step_3": "+3.0s (+90 frames)"
+  },
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "scheduler": "ReduceLROnPlateau",
+  "scheduler_params": {
+    "mode": "min",
+    "factor": 0.5,
+    "patience": 3
+  },
+  "early_stopping_patience": 6,
+  "gradient_clipping_max_norm": 1.0,
+  "seed": 42,
+  "batch_size": 64,
+  "epochs": 15,
+  "feature_names": [
+    "crowd_density",
+    "avg_speed",
+    "velocity_variance",
+    "acceleration",
+    "direction_entropy",
+    "optical_flow_magnitude",
+    "optical_flow_direction",
+    "congestion_ratio",
+    "zone_occupancy",
+    "avg_inter_person_distance"
+  ]
+}

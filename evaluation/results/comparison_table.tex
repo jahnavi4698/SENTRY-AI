@@ -1,0 +1,16 @@
+\begin{table*}[t]
+\centering
+\caption{Performance Comparison of Baseline Models and Proposed SENTRY AI Architecture on Benchmark Dataset}
+\label{tab:model_comparison}
+\begin{tabular}{lcccccccccc}
+\hline
+\textbf{Model} & \textbf{Acc.} & \textbf{Prec.} & \textbf{Rec.} & \textbf{F1} & \textbf{MAE} & \textbf{RMSE} & \textbf{ROC-AUC} & \textbf{FAR (\%)} & \textbf{EDT (s)} & \textbf{Lat. (ms)} \\
+\hline
+Optical Flow & 0.7642 & 0.0000 & 0.0000 & 0.0000 & 25.8828 & 31.8513 & 0.6284 & 0.00\% & 0.20s & 0.001ms \\
+Random Forest & 0.7875 & 1.0000 & 0.0986 & 0.1795 & 18.7743 & 25.1950 & 0.9462 & 0.00\% & 0.30s & 0.009ms \\
+XGBoost & 0.7702 & 1.0000 & 0.0255 & 0.0496 & 18.7387 & 24.9336 & 0.9473 & 0.00\% & 0.20s & 0.005ms \\
+Basic LSTM & 0.7642 & 0.0000 & 0.0000 & 0.0000 & 39.1996 & 39.3349 & 0.4214 & 0.00\% & 0.20s & 0.112ms \\
+SENTRY AI & 0.9585 & 0.9790 & 0.8420 & 0.9054 & 4.8038 & 12.9724 & 0.9798 & 0.56\% & 2.52s & 1.811ms \\
+\hline
+\end{tabular}
+\end{table*}

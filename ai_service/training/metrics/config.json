@@ -1,0 +1,23 @@
+{
+  "system_name": "SENTRY AI Machine Learning System",
+  "dataset_name": "20-Feature Multi-Dataset Benchmark",
+  "model_architecture": "CrowdPanicLSTM",
+  "model_version": "2.0.0",
+  "sequence_count": 20000,
+  "input_dim": 20,
+  "hidden_dim": 64,
+  "num_layers": 2,
+  "output_dim": 3,
+  "seq_len": 30,
+  "fps": 30.0,
+  "prediction_horizons_fps": [
+    "+1.0s (+30f)",
+    "+2.0s (+60f)",
+    "+3.0s (+90f)"
+  ],
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "batch_size": 128,
+  "seed": 42
+}

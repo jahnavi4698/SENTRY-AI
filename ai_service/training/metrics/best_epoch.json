@@ -1,0 +1,8 @@
+{
+  "best_val_loss": 136.9546,
+  "mae": 4.8456,
+  "rmse": 11.7028,
+  "r2_score": 0.7995,
+  "f1_score": 0.8418,
+  "early_panic_detection_acc_pct": 78.34
+}
