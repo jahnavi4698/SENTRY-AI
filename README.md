@@ -154,15 +154,4 @@ docker-compose up --build
 
 Access the Command Center UI at `http://localhost:3000`.
 
----
 
-## 6. Placement & Interview Defense Q&A Guide
-
-### Q1: Why use Optical Flow (Farneback) over plain bounding box detection?
-**Answer**: Person detection bounding boxes provide spatial counts ($N$), but lack fine-grained pixel-level kinetic velocity fields. Farneback dense Optical Flow calculates vector displacement for every pixel, enabling early detection of sudden directional shifts and micro-turbulence even when individuals overlap in crowded choke points.
-
-### Q2: How does the PyTorch LSTM predict panic risk 10–30 seconds ahead?
-**Answer**: We maintain a sliding window sequence buffer of trailing 30 frames containing normalized spatial-kinetic vectors $[D, V_{avg}, A_{avg}, H_{dir}, M_{of}, \text{PRS}]$. The 2-layer LSTM temporal network learns non-linear sequence transitions to forecast future trajectory points ($PRS_{t+10s}, PRS_{t+20s}, PRS_{t+30s}$).
-
-### Q3: What is the Explainable AI (XAI) breakdown?
-**Answer**: Surveillance operators cannot trust a black-box model score during emergencies. SENTRY AI calculates mathematical attribution weights showing exact percentage contributions (e.g. "Direction Entropy contributed 35%, Acceleration Spikes 25%"), allowing operators to verify *why* an alert fired.
